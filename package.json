@@ -1,0 +1,24 @@
+{
+  "name": "remotion-bidan-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Walkthrough Video Sistem Informasi Praktik Mandiri Bidan Ria Indrasti (1920x1080)",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "build": "tsc --noEmit",
+    "render": "remotion render WalkthroughSistemBidan out/walkthrough-sistem-bidan.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.286",
+    "@remotion/transitions": "4.0.286",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.286"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.3",
+    "typescript": "^5.7.3"
+  }
+}
